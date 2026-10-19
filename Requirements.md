@@ -13,7 +13,7 @@
 * Responsive
 * Easy to maintain
 
-#Hardware Requirements
+# Hardware Requirements
 * Raspberry Pi 4+
 * Monitor
 * Keyboard
