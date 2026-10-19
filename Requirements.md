@@ -18,3 +18,7 @@
 * Monitor
 * Keyboard
 * network connection
+
+# System Requirements
+* Raspberry Pi linux
+* Visual Studio Code
