@@ -4,7 +4,7 @@
 * Prevent duplicate events being posted as well as duplicate people checking in to the same reference number
 * Store attendance
 * Generate reports for things like attendance and number of people booked
-* Export data from a database to display events or check if someone has boked that event
+* Export data from a database to display events or check if someone has booked that event
 
 # Non-Functional Requirements
 * Reliable
