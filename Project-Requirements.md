@@ -22,3 +22,5 @@
 # System Requirements
 * Raspberry Pi linux
 * Visual Studio Code
+* GitHub
+* SourceTree/Something similar
