@@ -3,6 +3,6 @@
 <img width="688" height="198" alt="image" src="https://github.com/user-attachments/assets/9e0da0d6-fd60-48ed-823d-32f3a9178372" />
 
 
-# Wireframes
+# Low Fidelity Wireframes
 <img width="1203" height="860" alt="image" src="https://github.com/user-attachments/assets/82a70b0b-0ee3-425f-bc6e-d87d8eca6d9a" />
 <img width="1205" height="856" alt="image" src="https://github.com/user-attachments/assets/7d2fdb57-4721-4d6e-8e82-e8fc46db6da4" />
