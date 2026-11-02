@@ -1,10 +1,10 @@
 # Functional Requirements
-* Search bookings
-* Check in attendees
-* Prevent duplicates
+* Search for bookings/Find listed event
+* Check in attendees to specific events
+* Prevent duplicate events being posted as well as duplicate people checking in to the same reference number
 * Store attendance
-* Generate reports
-* Export data
+* Generate reports for things like attendance and number of people booked
+* Export data from a database to display events or check if someone has boked that event
 
 # Non-Functional Requirements
 * Reliable
