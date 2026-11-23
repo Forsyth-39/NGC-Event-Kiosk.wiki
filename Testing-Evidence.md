@@ -29,7 +29,7 @@
 * The test failed - When a user who had not checked in yet tried to check in, it was not letting them, saying they had already checked in
 * Retest passed - A user who has not already checked in is able to check in and a user who has not already checked in cannot check in again
 * The test failed - When the user tried to check in an error would show up or the database would not update
-* Retest passed - The database is not updated if a user checks in
+* Retest passed - The database is now updated if a user checks in
 * The test passed - When a user who has just checked in logins in with the booking reference and tries to check in again, they are unable to
 
 # Screenshots
