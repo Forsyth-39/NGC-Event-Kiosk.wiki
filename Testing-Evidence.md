@@ -6,6 +6,7 @@
 * Prints True when user enters a valid booking reference that is in the database table
 * Print a descriptive message when validating the user input and it fails (Length check for the booking reference)
 * Print a descriptive message when validating the user input and it fails. Validating the format of the booking reference (3 letters and 5 numbers)
+* Get all information based on the booking reference number (First name, Last name, ID, booking reference, and checked in)
 
 # Results
 ### Connecting to a database
@@ -15,6 +16,7 @@
 * The test passed - The user can enter their booking reference which is then found in the database
 * The test passed - The correct error message is outputted when the input is too large or too small
 * The test passed - The correct error message is outputted when the input is in an incorrect format
+* The test passed - The whole row was printed to the console successfully
 
 # Screenshots
 ### Connecting to a database
@@ -24,6 +26,8 @@
 * <img width="273" height="50" alt="image" src="https://github.com/user-attachments/assets/9a6b337a-23ee-486e-b984-8676495122b7" />
 * <img width="486" height="50" alt="image" src="https://github.com/user-attachments/assets/c2bd0098-59bf-4d86-aac4-50f8929f1b61" />
 * <img width="497" height="58" alt="image" src="https://github.com/user-attachments/assets/f5b8243c-f4b6-477a-8dc0-09aa0588a616" />
+* <img width="288" height="51" alt="image" src="https://github.com/user-attachments/assets/acd4a5b1-88a0-45f2-9465-954e4048a37e" />
+
 
 
 
