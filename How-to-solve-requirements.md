@@ -2,8 +2,7 @@
 * for this project, my intended solution is to create a python that will be able to connect to a database, allow users to log in by entering details like  Reference number, booking number or their name, and then allow them to check in. This will then output the user's seat number and make sure that not other user can check in as them or have the same seat as them.
 
 # Search bookings
-* You can solve this requirement by using SQL to check the database using lines like FROM * SELECT _primary key name_ WHERE _any refinements needed_
-* You could also solve this by
+* You can solve this requirement by using SQL to check the database using lines like FROM * SELECT _primary key name_ WHERE _any refinements needed_ when using mysql
 
 # Check in attendees
 * You can solve this by making a sign up/login feature using python. This can be done by storing user names in the database to allow users to login and see what events they have booked
