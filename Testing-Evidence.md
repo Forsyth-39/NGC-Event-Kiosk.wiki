@@ -38,8 +38,8 @@
 * <img width="486" height="50" alt="image" src="https://github.com/user-attachments/assets/c2bd0098-59bf-4d86-aac4-50f8929f1b61" />
 * <img width="497" height="58" alt="image" src="https://github.com/user-attachments/assets/f5b8243c-f4b6-477a-8dc0-09aa0588a616" />
 * <img width="288" height="51" alt="image" src="https://github.com/user-attachments/assets/acd4a5b1-88a0-45f2-9465-954e4048a37e" />
-* <img width="354" height="52" alt="image" src="https://github.com/user-attachments/assets/3764e206-61af-4ece-8651-3dfa795b6940" />
 ### Allowing the user to check in
+* <img width="354" height="52" alt="image" src="https://github.com/user-attachments/assets/3764e206-61af-4ece-8651-3dfa795b6940" />
 * <img width="352" height="167" alt="image" src="https://github.com/user-attachments/assets/92d30e66-d97b-4f7c-bd25-b3cd6959fe78" />
 * <img width="272" height="102" alt="image" src="https://github.com/user-attachments/assets/5797bc6d-f293-4573-8c15-76a5a8645165" />
 
