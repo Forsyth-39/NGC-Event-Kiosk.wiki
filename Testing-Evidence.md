@@ -13,6 +13,7 @@
 * Retest of the test above
 * When a user who has not already checked in, checks in, the database should be updated to reflect they have checked in
 * Retest the test above after fix
+* When a user has checked in then try to check in again, they should now be unable to check in
 
 # Results
 ### Connecting to a database
@@ -23,11 +24,13 @@
 * The test passed - The correct error message is outputted when the input is too large or too small
 * The test passed - The correct error message is outputted when the input is in an incorrect format
 * The test passed - The whole row was printed to the console successfully
+### Allowing thee user to check in
 * The test passed - When a user who has already checked in tries to check in again, a message is outputted to them
 * The test failed - When a user who had not checked in yet tried to check in, it was not letting them, saying they had already checked in
 * Retest passed - A user who has not already checked in is able to check in and a user who has not already checked in cannot check in again
 * The test failed - When the user tried to check in an error would show up or the database would not update
 * Retest passed - The database is not updated if a user checks in
+* The test passed - When a user who has just checked in logins in with the booking reference and tries to check in again, they are unable to
 
 # Screenshots
 ### Connecting to a database
@@ -42,6 +45,8 @@
 * <img width="354" height="52" alt="image" src="https://github.com/user-attachments/assets/3764e206-61af-4ece-8651-3dfa795b6940" />
 * <img width="352" height="167" alt="image" src="https://github.com/user-attachments/assets/92d30e66-d97b-4f7c-bd25-b3cd6959fe78" />
 * <img width="272" height="102" alt="image" src="https://github.com/user-attachments/assets/5797bc6d-f293-4573-8c15-76a5a8645165" />
+* <img width="357" height="53" alt="image" src="https://github.com/user-attachments/assets/e83963d3-9330-4046-827c-8d3ccb79f1cc" />
+
 
 
 
