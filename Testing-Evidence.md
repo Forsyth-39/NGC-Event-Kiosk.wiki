@@ -18,12 +18,12 @@
 
 # Screenshots
 ### Connecting to a database
-<img width="228" height="84" alt="image" src="https://github.com/user-attachments/assets/de452f0d-2a1c-4833-818d-379bdd5974ac" />
+* <img width="228" height="84" alt="image" src="https://github.com/user-attachments/assets/de452f0d-2a1c-4833-818d-379bdd5974ac" />
 ### Creating a login interface for the user
-<img width="285" height="43" alt="image" src="https://github.com/user-attachments/assets/4ffb9a5d-8518-41ad-8dc1-25ee9831d51d" />
-<img width="273" height="50" alt="image" src="https://github.com/user-attachments/assets/9a6b337a-23ee-486e-b984-8676495122b7" />
-<img width="486" height="50" alt="image" src="https://github.com/user-attachments/assets/c2bd0098-59bf-4d86-aac4-50f8929f1b61" />
-<img width="497" height="58" alt="image" src="https://github.com/user-attachments/assets/f5b8243c-f4b6-477a-8dc0-09aa0588a616" />
+* <img width="285" height="43" alt="image" src="https://github.com/user-attachments/assets/4ffb9a5d-8518-41ad-8dc1-25ee9831d51d" />
+* <img width="273" height="50" alt="image" src="https://github.com/user-attachments/assets/9a6b337a-23ee-486e-b984-8676495122b7" />
+* <img width="486" height="50" alt="image" src="https://github.com/user-attachments/assets/c2bd0098-59bf-4d86-aac4-50f8929f1b61" />
+* <img width="497" height="58" alt="image" src="https://github.com/user-attachments/assets/f5b8243c-f4b6-477a-8dc0-09aa0588a616" />
 
 
 
