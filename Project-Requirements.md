@@ -23,4 +23,4 @@
 * Raspberry Pi linux
 * Visual Studio Code
 * GitHub
-* SourceTree/Something similar
+* SourceTree/GitHub Desktop
