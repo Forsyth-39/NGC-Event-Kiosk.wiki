@@ -1,1 +1,1 @@
-Welcome to the Programs wiki!
+NGC Event Kiosk
