@@ -6,7 +6,7 @@
 * Prints True when user enters a valid booking reference that is in the database table
 * Print a descriptive message when validating the user input and it fails (Length check for the booking reference)
 * Print a descriptive message when validating the user input and it fails. Validating the format of the booking reference (3 letters and 5 numbers)
-* Get all information based on the booking reference number (First name, Last name, ID, booking reference, and checked in)
+* Test data can be gotten based on the valid booking reference entered (First name, Last name, ID, booking reference, and checked in)
 ### Allowing the user to check in
 * If a user has already checked in then a message should be outputted saying they have already checked in
 * When a user has not already checked in they should be able to check in
